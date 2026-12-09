@@ -1,5 +1,5 @@
 const router = require('express').Router();
-const Product = require('../models/Products');
+const Product = require('../models/Product');
 const auth = require('../middleware/auth');
 const admin = require('../middleware/admin');
 
