@@ -2,7 +2,7 @@ const router = require('express').Router();
 const auth = require('../middleware/auth');
 const admin = require('../middleware/admin');
 const Order = require('../models/Order');
-const Product = require('../models/Products');
+const Product = require('../models/Product');
 
 const STATUSES = ['Order received', 'Tractor in garage', 'Work in progress', 'Ready for pickup'];
 
